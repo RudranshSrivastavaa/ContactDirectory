@@ -9,7 +9,7 @@ A simple contact directory application with:
 
 ## ⚙️ Setup Instructions
 
-### 🔹 1. Frontend Setup
+### 1. Frontend Setup
 
 ```bash
 cd Frontend
@@ -21,7 +21,7 @@ npm run dev
 
 ---
 
-### 🔹 2. Backend Setup (JSON Server)
+### 2. Backend Setup (JSON Server)
 
 ```bash
 cd Backend
